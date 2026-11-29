@@ -1,0 +1,51 @@
+HTTP Error 404: Not Found{"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: BLD"}}}
+$BLD: No data found, symbol may be delisted
+
+1 Failed download:
+['BLD']: No data found, symbol may be delisted
+HTTP Error 404: Not Found{"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: PEGXD"}}}
+$PEGXD: No data found, symbol may be delisted
+
+1 Failed download:
+['PEGXD']: No data found, symbol may be delisted
+$TLNE: No data found, symbol may be delisted
+
+1 Failed download:
+['TLNE']: No data found, symbol may be delisted
+$WTO: possibly delisted; no price data found  (period=1y)
+
+1 Failed download:
+['WTO']: possibly delisted; no price data found  (period=1y)
+prices 1598 of 1598 86 s
+12:20:01 done 50 of 1598
+12:20:08 done 100 of 1598
+12:20:16 done 150 of 1598
+12:20:23 done 200 of 1598
+12:20:31 done 250 of 1598
+12:20:38 done 300 of 1598
+12:20:46 done 350 of 1598
+12:20:54 done 400 of 1598
+12:21:02 done 450 of 1598
+12:21:10 done 500 of 1598
+12:21:17 done 550 of 1598
+12:21:25 done 600 of 1598
+12:21:32 done 650 of 1598
+12:21:40 done 700 of 1598
+12:21:48 done 750 of 1598
+12:21:55 done 800 of 1598
+12:22:03 done 850 of 1598
+12:22:10 done 900 of 1598
+12:22:17 done 950 of 1598
+12:22:25 done 1000 of 1598
+12:22:33 done 1050 of 1598
+12:22:41 done 1100 of 1598
+12:22:48 done 1150 of 1598
+12:22:56 done 1200 of 1598
+12:23:04 done 1250 of 1598
+12:23:13 done 1300 of 1598
+12:23:21 done 1350 of 1598
+12:23:28 done 1400 of 1598
+12:23:36 done 1450 of 1598
+12:23:44 done 1500 of 1598
+12:23:51 done 1550 of 1598
+finished; errors 0

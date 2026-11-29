@@ -1,0 +1,22 @@
+HTTP Error 404: Not Found{"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: BLD"}}}
+$BLD: No data found, symbol may be delisted
+
+1 Failed download:
+['BLD']: No data found, symbol may be delisted
+HTTP Error 404: Not Found{"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: PEGXD"}}}
+$PEGXD: No data found, symbol may be delisted
+
+1 Failed download:
+['PEGXD']: No data found, symbol may be delisted
+$TLNE: No data found, symbol may be delisted
+
+1 Failed download:
+['TLNE']: No data found, symbol may be delisted
+$WTO: possibly delisted; no price data found  (period=1y)
+
+1 Failed download:
+['WTO']: possibly delisted; no price data found  (period=1y)
+prices 1598 of 1598 78 s
+12:26:45 done 50 of 101
+12:26:52 done 100 of 101
+finished; errors 0
